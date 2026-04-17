@@ -1,0 +1,233 @@
+DSAI5201 Project Instructions
+AI and Big Data Computing in Practice
+Spring 2026
+The Course Project consists of two major components: the Final Report and the In-class
+Presentation. To ensure a smooth execution and successful delivery of your project, we have
+outlined detailed instructions and requirements below. Please read them carefully.
+1 Final Report Guidelines (30% of the final score)
+This project submission accounts for 30% of your final grade. Please review the two options
+below and choose one to complete.
+1.1 Option 1: Comprehensive Survey (Survey Track)
+This option is suitable for students who wish to conduct a deep-dive academic investigation into
+a specific domain. A high-quality survey is not just a summary of papers but a critical synthesis
+of the state-of-the-art.
+• Task: Conduct a comprehensive survey of AI and Big Data development in a specific
+vertical sector (e.g., Finance, Manufacturing, Agriculture, Education, Urban Planning,
+etc.).
+• Key Components to Include:
+– Taxonomy: Develop a clear classification of existing technologies or methodologies
+in the chosen sector.
+– Comparative Analysis: Compare different approaches in terms of efficiency, scalability, and practical constraints.
+– Future Challenges: Identify at least 3–5 open research problems or technical bottlenecks in the industry.
+• Constraint: The chosen topic must be different from those already discussed in class
+lectures.
+• Requirement:
+– Submit a report of ≥ 10 pages (3000–4000 words).
+– Format: Single column, excluding references and mandatory statement of contribution, pdf version.
+1.2 Option 2: Algorithm Implementation (Applied Track)
+This option is suitable for students who wish to apply AI algorithms to solve real-world problems
+using code.
+• Task: Apply a cutting-edge AI algorithm to solve a specific real-world problem.
+• Requirement:
+– Submit a report of ≥ 5 pages (single column, excluding references and mandatory
+statement of contribution), pdf version.
+– Must include code submission and demo results.
+– Important: Public code/datasets can be used, but new contributions (e.g., new
+datasets, improved methods, ablation studies, or new insights) must be sufficiently
+added.
+Reference Topics & Detailed Tasks (For Option 2 Only)
+You may select a topic directly from this list or use it as a foundation for your own idea.
+Category 1: LLM & NLP (Prompting & Evaluation)
+1. Benchmarking Hallucinations in Domain-Specific LLMs
+Task: Design specialized questions (e.g., Law/Medicine) to evaluate factual error frequency
+in models like Llama-3 or Qwen.
+2. Optimizing Few-Shot Prompting for Low-Resource Languages
+Task: Explore how example quantity/quality affects LLM performance on translation or
+sentiment analysis for non-English languages.
+3. Comparative Analysis of Zero-shot Summarization Strategies
+Task: Evaluate prompts like ”TL;DR” vs. ”Structured Bullet Points” across various news
+genres.
+4. Assessing Robustness against Adversarial Text Inputs
+Task: Test if LLMs remain accurate when inputs contain typos, slang, or character-level
+perturbations.
+5. Benchmarking LLMs on Specialized Legal and Medical Reasoning
+Task: Test how models handle professional knowledge using RAG or few-shot prompting
+techniques.
+6. Zero-shot Text Style Transfer via Constraint-Guided Prompting
+Task: Transform text styles (e.g., formal to informal) without retraining the model.
+7. Multi-perspective Rumor Detection on Social Media
+Task: Use BERT or RoBERTa to classify fake news based on content and user comment
+sentiment.
+8. Evaluating Cross-lingual Consistency of Commonsense Reasoning
+Task: Test if models maintain logical consistency when the same cultural question is asked
+in different languages.
+Category 2: MLLM & CV (Vision-Language Inference)
+1. Evaluation of Multi-modal LLMs on Complex Chart Interpretation
+Task: Use MLLMs to extract and reason over data from bar graphs or flowcharts and
+verify summary accuracy.
+2. Zero-shot Image Classification using CLIP-based Architectures
+Task: Implement an image retrieval or classification pipeline using pre-trained CLIP
+weights.
+3. Detecting AI-Generated Content in Social Media Visuals
+Task: Use MLLMs as ”judges” to distinguish real photos from Diffusion model outputs
+by analyzing visual artifacts.
+4. Automated Image Captioning for Specialized Domains
+Task: Apply VLMs to describe specific scenes (e.g., laboratory equipment) and evaluate
+technical precision.
+5. Investigating Visual Hallucinations in Multimodal LLMs
+Task: Identify cases where models like LLaVA or GPT-4o fail to describe details and
+propose a taxonomy of errors.
+6. Enhancing Image Captioning via MLLM Semantic Refinement
+Task: Combine traditional CV object detectors with MLLMs to generate contextually rich
+captions.
+7. Quantization and Pruning of Lightweight Vision Models
+Task: Optimize models like YOLOv8 for efficient edge deployment without significant
+accuracy loss.
+8. Sentiment-driven Video Summarization
+Task: Combine video keyframe extraction with ASR (Speech-to-Text) for concise video
+summaries.
+2
+Category 3: Practical AI Applications (RAG, Knowledge & Security)
+1. Building a Lightweight RAG System for Academic Papers
+Task: Use a vector database (FAISS) and LLM to build a system for answering questions
+based on local PDFs.
+2. Automated Knowledge Extraction from Technical Documentation
+Task: Identify key entities and relationships from manuals to generate structured concept
+maps.
+3. Structured Knowledge Extraction from Financial Reports
+Task: Use layout-aware MLLMs to convert PDF tables/charts into structured formats like
+JSON.
+4. Assessing Code-LLMs in Vulnerability Detection
+Task: Evaluate how CodeLlama or DeepSeek-Coder identify security flaws and generate
+patches for Python/C++.
+1.3 Final Format Guidelines
+• Deadline: 11:59 PM, 19 April.
+• Late Policy: Late submissions will incur a 20-point deduction (from a total of 100)
+per day. Submissions will not be accepted once graded components are published.
+• Format: Submit one single PDF file. For Option 2, include code links (e.g., GitHub) or
+appendices within this PDF. For additional details regarding project scope and technical
+requirements, please refer to the preceding sections of this document.
+• Mandatory Statement of Contribution (One Page): The final PDF must include a
+dedicated page listing the following for each member to ensure fair assessment: (1) Identification: Full Student Name and Student ID. (2) Responsible Sections: Explicitly
+list the specific report chapters/sections authored by the member. (3) Task Description:
+Briefly describe individual roles (e.g., data collection, coding, analysis). Note: Failure to
+include this statement with specific section assignments may result in grading delays or
+individual mark adjustments.
+1.4 General Grading Rubrics (Applicable to Both Options)
+• Depth of Analysis (10%): Thoroughness of the survey (Option 1) or technical correctness (Option 2).
+• Technical Contribution (10%): Clarity of synthesis (Option 1) or new contributions/insights (Option 2).
+• Organization & Clarity (10%): Professional formatting and adherence to requirements.
+1.5 Tips for Success
+• Early Coordination: Finalize your team (3–4 members) and topic by Week 5.
+• For Survey (Option 1): Avoid simply ”listing” papers. We look for your unique insights
+into how different technologies address specific industry pain points.
+• For Implementation (Option 2): Running existing code is not enough; we look for
+new insights, ablation studies, or improved methods.
+• Literature Breadth: For the survey track, ensure you cite at least 15–20 high-quality
+references (top-tier conferences/journals).
+2 Presentation (40% of the final score)
+This section outlines the requirements for the final project presentation, the grading criteria for
+presenters, and the specific expectations for audience engagement.
+3
+2.1 Project Presentation (30% of the final score)
+The presentation session accounts for 30% of the final grade. While the project is a collaborative effort, individual contributions and the team’s ability to communicate effectively will be
+assessed. The specific requirements are as follows:
+• Mandatory Participation: Every group member is required to participate in the presentation. Each member must specifically cover the components of the project they were
+personally responsible for (e.g., data preprocessing, model architecture, or result analysis).
+• Time Constraint (10 Minutes Total): The total presentation time for each group is
+strictly limited to 10 minutes. The group may allocate the time among members as they
+see fit. Going overtime may result in a deduction in the ”Delivery & Organization” score.
+• Cohesion: Although members present their specific parts, the team must ensure the
+overall presentation flows logically as a cohesive story, rather than appearing as a disjointed
+collection of individual reports.
+• Q&A Session (5 Minutes): Following the presentation, there will be a 5-minute Q&A
+session. The group is expected to answer questions raised by the audience (classmates)
+and the instructor. This session tests your depth of understanding and ability to defend
+your methodology.
+2.2 Project Presentation Engagement (10% of the final score)
+According to course requirements, the presentation session is not only an assessment of the
+presenting group but also an evaluation of the audience’s critical thinking and academic communication skills. 10% of your total grade is dedicated to your engagement during these
+sessions.
+• Mandatory Participation: All students are required to attend and actively engage in
+every project presentation session. Mere physical attendance does not constitute engagement.
+• Raising Non-trivial Questions:
+– Definition: A “non-trivial” question addresses the core logic, methodological choices,
+data validity, or potential application scenarios of the project.
+– Avoid: Questions that can be answered with a simple “Yes/No,” or superficial comments regarding formatting (e.g., “The font size is too small”).
+– Example: “Given the class imbalance in your dataset, why did you choose Accuracy
+over F1-score as your primary metric?” (Valid/Non-trivial) vs. “How long did it take
+you to finish this?” (Trivial).
+• Pointing out Limitations/Strengths with Justifications:
+– Statements like “Great job” or “This method is flawed” are insufficient on their own.
+Every critique must be supported by justification.
+– Evaluations should be grounded in the evidence presented, the logical flow of the
+argument, or comparisons with relevant literature.
+• Constructive Comments:
+– You are encouraged to provide suggestions for Future Work.
+– Comments should be constructive, aiming to help the presenting group refine their
+research rather than simply criticizing it.
+2.3 Grading Rubrics
+The grading is divided into two components: the Presentation Score (for the group presenting)
+and the Individual Engagement Score (for the audience).
+Important Note on Presentation Evaluation Presentation Score is intended to assess
+students’ abilities in presenting their work and communicating with others. It focuses on how
+clearly they explain the problem, communicate their ideas, justify the significance and novelty
+of their work, and analyze the strengths and limitations of the project. It does not measure the
+overall completeness of the project, which will be instead assessed separately in the written
+report.
+4
+To ensure fairness, presentation scores will be determined relative only to the groups presenting within the same teaching week, and the score distribution of groups of each teaching
+week will be similar. This policy is to ensure fairness among different groups.
+Presentation Score (For Presenters) The group’s presentation will be evaluated based on
+the four dimensions shown in Table 1. These criteria are designed to assess the quality of the
+presentation itself, rather than the total amount of completed work.
+Dimension Criteria Weight
+Communication of
+Problem and Ideas
+The presentation clearly explains the problem, its motivation, and the main ideas of the project. Technical concepts, methodology, or analytical framework are
+communicated in a way that the audience can follow
+and understand.
+35%
+Project Analysis and Critical
+Thinking
+The group demonstrates the ability to analyze and
+evaluate the project critically, including its significance, novelty, strengths, limitations, and potential implications. Arguments are logical and well-supported.
+30%
+Fluent Delivery
+and Organization
+The presentation is well-structured, coherent, and easy
+to follow. The speakers communicate clearly and confidently, and the slides effectively support the presentation.
+25%
+Q&A Defense The group accurately understands questions and provides logical, well-reasoned answers that reflect a solid
+understanding of the presented work.
+10%
+Table 1: Project Presentation Grading Rubric
+Engagement Score (For Audience) Engagement Score is assessed at the group level.
+For each presentation, audience groups should first discuss internally and then designate one
+representative to raise questions or provide comments on behalf of the whole group. Any
+engagement during the discussion session will therefore be treated as a group contribution,
+and the resulting score will be assigned to the entire group. The grading scale is as follows:
+• Excellent (9–10 pts): Proactively speaks up during multiple sessions; questions show
+deep insight; identifies key methodological flaws or unique strengths; comments offer concrete suggestions for improvement.
+• Good (7–8 pts): High level of engagement; questions are relevant and reasonable, though
+perhaps less deep; provides basic evaluation of pros/cons with some justification.
+• Fair (5–6 pts): Speaks occasionally; questions are somewhat superficial or focus mainly
+on minor details; evaluations lack sufficient supporting arguments.
+• Poor (0–4 pts): Rarely speaks; absent from sessions; or provides only empty comments
+(e.g., “Good presentation”) without substance.
+2.4 Tips for Success
+To achieve high marks in both presentation and interaction, consider the following advice:
+For Presenters:
+1. Know Your Audience: Assume the audience has general background knowledge but
+does not know the specific details of your project. Avoid excessive jargon and use clear
+logic to tell a story.
+2. Visuals Matter: Do not crowd slides with large blocks of text. Use flowcharts, architecture diagrams, and key data visualizations to support your points.
+5
+3. Anticipate Hard Questions: During rehearsal, identify the “weak links” or limitations
+in your project and prepare honest, thoughtful defenses for them.
+For Audience:
+1. Active Listening: Take notes. Record points where you feel confused or where the logic
+seems to jump; these are often the best starting points for good questions.
+2. Be Specific: When asking a question, refer to specific slide numbers or specific experimental results (e.g., “On Slide 5, does the assumption hold given that...”).
+3. Constructive Tone: Maintain professional academic etiquette. The goal is to explore
+the truth together, not to make things difficult for your classmates.

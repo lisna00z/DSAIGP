@@ -1,0 +1,39 @@
+# Local IDE / settings
+.setting/
+nu_
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+fine-tune/venv/
+
+# Model checkpoints / weights (do not upload)
+fine-tune/models/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Logs and runtime outputs
+fine-tune/logs/
+*.log
+
+# Archives / exports
+*.7z
+*.zip
+*.tar
+*.gz
+
+# Local duplicated export folder
+words/
